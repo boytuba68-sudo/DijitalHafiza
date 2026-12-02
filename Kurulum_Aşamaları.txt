@@ -1,0 +1,33 @@
+DİJİTAL HAFIZA – AKILLI ZAMAN KAPSÜLÜ SİSTEMİ KURULUM VE ÇALIŞTIRMA
+KILAVUZU
+
+1.  ZIP dosyasını bir klasöre çıkartın.
+
+2.  Node.js ve MongoDB Community Server kurulu olmalıdır. MongoDB
+    Compass, örnek verileri aktarmak için kullanılabilir.
+
+3.  MongoDB servisini başlatın (varsayılan adres: 127.0.0.1:27017).
+
+4.  Örnek kayıtları kullanmak için Compass ile mongodb://127.0.0.1:27017
+    adresine bağlanın. dijitalhafiza veritabanını ve kapsuller
+    koleksiyonunu oluşturun (yoksa). Koleksiyonda Add Data > Import JSON
+    or CSV File seçeneğiyle kapsuller.json dosyasını içe aktarın. Aynı
+    kayıtları tekrar aktarmayın. Bu adım isteğe bağlıdır; uygulamada
+    yeni kayıt da oluşturulabilir.
+
+5.  DijitalHafiza proje klasöründe terminal açın. Sırasıyla şu komutları
+    çalıştırın:
+
+    npm install node server.js
+
+6.  MongoDB bağlantısının başarılı olduğunu ve sunucunun
+    http://127.0.0.1:3000 adresinde çalıştığını terminalden kontrol
+    edin. Terminali açık bırakın.
+
+7.  DijitalHafiza klasöründeki index.html dosyasını tarayıcıda açın.
+
+8.  Yeni kapsül oluşturma, listeleme, düzenleme, silme, arama ve tarih
+    bazlı filtreleme işlemlerini deneyebilirsiniz.
+
+NOT: Uygulama yerel ortamda çalışır. Tarihe bağlı mesaj gizleme arayüz
+özelliğidir; güvenli şifreleme olarak değerlendirilmemelidir.
